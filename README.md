@@ -4,7 +4,7 @@
 
 I bring **12+ years at the Williamson County Sheriff's Office, including detective work**, plus Marine Corps and professional physical-security experience. My work has involved investigations, fact-based reporting, confidential information, procedure development, training, coaching, and operational risk decisions.
 
-I earned an **Associate of Applied Science in Cybersecurity (May 2025)** and am pursuing a **Bachelor of Applied Science in Cybersecurity** at Austin Community College, with expected graduation in **2027**. I'm seeking an entry-level role in cybersecurity risk and compliance, IT audit support, or security investigations.
+I earned an **Associate of Applied Science in Local Area Network Systems, Cybersecurity Specialization (May 2025)** and am pursuing a **Bachelor of Applied Science in Cybersecurity** at Austin Community College, with expected graduation in **2027**. I'm seeking an entry-level role in cybersecurity risk and compliance, IT audit support, or security investigations.
 
 **How I lead:** My leadership experience spans Marine service, law enforcement crisis response, and security operations. At UPS, I supervised more than 40 employees, coached them through challenges, and moved people into assignments that better fit their strengths. In security operations, I wrote procedures and trained officers to put them into practice.
 
@@ -38,8 +38,8 @@ I earned an **Associate of Applied Science in Cybersecurity (May 2025)** and am 
 
 ## Education & Credentials
 
-- **AAS, Cybersecurity** — Austin Community College, May 2025
-- **BAS, Cybersecurity** — Austin Community College, in progress
+- **AAS, Local Area Network Systems (Cybersecurity Specialization)** — Austin Community College, May 2025
+- **BAS, Cybersecurity** — Austin Community College, expected 2027
 - **Google Cybersecurity Professional Certificate**
 - LAN systems administration and programming credentials/coursework
 
