@@ -19,7 +19,7 @@ I earned an **Associate of Applied Science in Local Area Network Systems, Cybers
 | **[Security Operations Training & Documentation](https://github.com/jdanford75/Security-Operations-Training-and-Documentation)** | [View the 22-slide training deck (PDF)](https://github.com/jdanford75/Security-Operations-Training-and-Documentation/blob/main/Security_Investigation_Training_Deck.pdf), plus a reporting checklist and coaching tools |
 | **[Orion Global — Cyber Incident Response Playbook](https://github.com/jdanford75/Orion-Global-Cyber-Incident-Response-Playbook)** | Visual academic ransomware playbook covering international notification issue spotting, incident command and evidence preservation |
 | **[ACME Insights — Web Application Security Assessment](https://github.com/jdanford75/ACME-Insights-Security-Assessment)** | Local authorized lab: browser inspection, DOM XSS observation, passive OWASP ZAP analysis and curl evidence |
-| **[Cyber Law — Consumer Privacy Analysis](https://github.com/jdanford75/Cyber-Law-Consumer-Privacy-Analysis)** | Academic privacy-law analysis of consent, data collection, consumer protection and potential compliance obligations |
+| **[NovaTech — Cyber Resilience Strategy](https://github.com/jdanford75/NovaTech-Cyber-Resilience-Strategy)** | Manufacturing ransomware recovery, vendor access, and a phased security plan based on lessons from Titan |
 
 ## Additional Cybersecurity & GRC Projects
 
@@ -30,7 +30,7 @@ I earned an **Associate of Applied Science in Local Area Network Systems, Cybers
 - [BrightLayer Analytics — Network Security Diagram](https://github.com/jdanford75/BrightLayer-Network-Security-Diagram) — visual network design, trust boundaries, and questions for validating assumed controls
 
 - [BYOD Policy Audit & GRC Assessment](https://github.com/jdanford75/BYOD-Policy-Audit-and-GRC-Assessment) — NIST-aligned audit planning, administrative controls and evidence requirements
-- [NovaTech Cyber Resilience Strategy](https://github.com/jdanford75/NovaTech-Cyber-Resilience-Strategy) — ransomware resilience, vendor access, zero trust and phased improvements
+- [Cyber Law — Consumer Privacy Analysis](https://github.com/jdanford75/Cyber-Law-Consumer-Privacy-Analysis) — privacy law, consent, and consumer protection
 - [Lexora — AI & Legal Document Governance](https://github.com/jdanford75/Lexora-AI-Legal-Document-Governance) — records lifecycle, RACI, human AI oversight and legal holds
 - [Active Directory Access Governance & Insider Risk](https://github.com/jdanford75/Active-Directory-Access-Governance-and-Insider-Risk) — audit scoping and qualitative access-risk analysis
 - [Widget Software Cybersecurity Resilience Plans](https://github.com/jdanford75/Business-Impact-Analysis-and-IT-Risk-Assessment) — five labs covering contingency policy, business impact and risk assessment, incident response, disaster recovery, and business continuity
