@@ -60,4 +60,6 @@ Interested in **entry-level cybersecurity / GRC, IT audit support, compliance co
 
 [LinkedIn](https://www.linkedin.com/in/jackdanford-infosec)
 
-*JaegerOps source code is retained [here](https://github.com/jdanford75/Jaegerops-site); its former public website is not currently live.*
+**[JaegerOps Security Consulting — live website](https://jaegerops.com)** — my independent security advisory practice, with illustrative work samples and a free security readiness assessment.
+
+*The [earlier JaegerOps website source repository](https://github.com/jdanford75/Jaegerops-site) is retained for reference.*
