@@ -1,6 +1,6 @@
 # Jack Danford
 
-**Former Detective | Marine Corps Veteran | Cybersecurity BAS Student | GRC, IT Audit & Security Investigations**
+**Cybersecurity GRC | Risk Assessment & Compliance | Former Detective | U.S. Marine Veteran | BAS Cybersecurity Student**
 
 I bring **12+ years at the Williamson County Sheriff's Office, including detective work**, plus Marine Corps and professional physical-security experience. My work has involved investigations, fact-based reporting, confidential information, procedure development, training, coaching, and operational risk decisions.
 
@@ -13,9 +13,9 @@ I earned an **Associate of Applied Science in Local Area Network Systems, Cybers
 | Project | What you’ll find |
 | --- | --- |
 | **[Physical Access Governance & Control Standardization](https://github.com/jdanford75/Physical-Access-Governance-and-Control-Standardization)** | Sample access standard, decision and evidence matrix, and officer training plan |
+| **[MercuryPay — Vendor Risk & PCI Due Diligence](https://github.com/jdanford75/MercuryPay-Vendor-Risk-and-PCI-Due-Diligence)** | Academic Excel vendor checklist, contractual gap analysis, PCI DSS evidence requests and follow-up tracking |
 | **[Microsoft 365 Account Takeover & Payment Fraud](https://github.com/jdanford75/Microsoft-365-Account-Takeover-Case-Study)** | Published-campaign analysis, evidence assessment, and a proposed Microsoft 365 detection and triage plan |
 | **[BitLocker Control Verification](https://github.com/jdanford75/BitLocker-Control-Verification)** | Hands-on Windows encryption verification, audit evidence, and a point-in-time control conclusion |
-| **[MercuryPay — Vendor Risk & PCI Due Diligence](https://github.com/jdanford75/MercuryPay-Vendor-Risk-and-PCI-Due-Diligence)** | Academic Excel vendor checklist, contractual gap analysis, PCI DSS evidence requests and follow-up tracking |
 | **[Security Operations Training & Documentation](https://github.com/jdanford75/Security-Operations-Training-and-Documentation)** | [View the 22-slide training deck (PDF)](https://github.com/jdanford75/Security-Operations-Training-and-Documentation/blob/main/Security_Investigation_Training_Deck.pdf), plus a reporting checklist and coaching tools |
 | **[Orion Global — Cyber Incident Response Playbook](https://github.com/jdanford75/Orion-Global-Cyber-Incident-Response-Playbook)** | Visual academic ransomware playbook covering international notification issue spotting, incident command and evidence preservation |
 | **[ACME Insights — Web Application Security Assessment](https://github.com/jdanford75/ACME-Insights-Security-Assessment)** | Local authorized lab: browser inspection, DOM XSS observation, passive OWASP ZAP analysis and curl evidence |
@@ -60,6 +60,6 @@ Interested in **entry-level cybersecurity / GRC, IT audit support, compliance co
 
 [LinkedIn](https://www.linkedin.com/in/jackdanford-infosec)
 
-**[JaegerOps Security Consulting — live website](https://jaegerops.com)** — my independent security advisory practice, with illustrative work samples and a free security readiness assessment.
+**[JaegerOps Security Consulting](https://jaegerops.com)** — a developing veteran-led security and GRC advisory initiative. Explore fictional work samples and the free introductory security readiness assessment. Paid engagements and the five security toolkits are not yet available.
 
-*The [earlier JaegerOps website source repository](https://github.com/jdanford75/Jaegerops-site) is retained for reference.*
+*The [earlier JaegerOps static website prototype](https://github.com/jdanford75/Jaegerops-site) is retained for reference; it is not the current website.*
